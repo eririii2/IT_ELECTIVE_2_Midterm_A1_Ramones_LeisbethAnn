@@ -1,8 +1,161 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "My Portfolio";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="container mt-5">
+
+    <section id="home" class="mb-5">
+        <img src="~/images/pedro.jpg"
+             alt="Profile Picture"
+             style="width:200px; height:200px; object-fit:cover;" />
+        <h1 class="display-4">Ramones, Leisbeth Ann B.</h1>
+        <h3>Beginner Software Developer</h3>
+        <p>Hello! I'm a beginner IT programming student, currently studying at Lyceum. This is my portfolio, showing what my strenghts and flaws in my writing code and understanding in programming.</p>
+
+        <a href="#projects" class="btn btn-primary me-2">
+            View Projects
+        </a>
+
+        <a href="#contact" class="btn btn-outline-primary">
+            Contact Me
+        </a>
+    </section>
+
+    <section id="about" class="mb-5">
+        <h2>About Me</h2>
+        <p><strong>Short Biography:</strong> I am passionate in digital art and animation, while also still learning in programming. I create different kind of projects, whether doing it as a hobby or making deadline of a assignment.</p>
+        <p><strong>Educational Background:</strong> I'm a 3rd-year BSIT student at Lyceum of Alabang, an aspiring artist and animator, and a learning programmer. Through the studies I have gone through, I have taken an interest to be a game developer, taking a advantage with my ability as a self-taught artist and animator.</p>
+        <p><strong>Career Goals:</strong> Being a aspire game developer, starting out small such as visual novel. Once grasping to programing, I'll be able to take into more ambitious projects in the future.</p>
+        <p><strong>Personal Interests:</strong> In my personal free time, I enjoy drawing, create animations to upload in my platform, playing video games, also learning about programming.</p>
+    </section>
+
+    <section id="skills" class="mb-5">
+        <h2>Skills</h2>
+        <p><strong>Programming Languages:</strong> Python, C#, VB.NET</p>
+        <p><strong>Web Technologies:</strong> HTML</p>
+        <p><strong>Databases:</strong> MS Access</p>
+        <p><strong>Development Tools:</strong> Visual Studio, Github</p>
+    </section>
+
+    <section id="projects" class="mb-5">
+        <h2 class="text-center mb-4">Projects</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+
+                    <img src="~/images/MainMenuForm.png"
+                         class="card-img-top"
+                         alt="Loan Calculator">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Loan Calculator</h5>
+
+                        <p class="card-text">
+                            A Windows Forms application that computes loan payments and displays the results.
+                        </p>
+
+                        <p>
+                            <strong>Technologies Used:</strong><br>
+                            C#<br>
+                            Windows Forms<br>
+                            Visual Studio 2022
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            View Details
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+
+                    <img src="~/images/Before_Entering_Information_1.png"
+                         class="card-img-top"
+                         alt="Student Registration">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Student Registration</h5>
+
+                        <p class="card-text">
+                            A Windows Forms application that registers students and displays their records.
+                        </p>
+
+                        <p>
+                            <strong>Technologies Used:</strong><br>
+                            C#<br>
+                            Windows Forms<br>
+                            Visual Studio 2022
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            View Details
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+
+                    <img src="~/images/MainMenuForms.png"
+                         class="card-img-top"
+                         alt="Main Menu Forms">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Main Menu Forms</h5>
+
+                        <p class="card-text">
+                            A Windows Forms application that combines multiple forms into one main menu.
+                        </p>
+
+                        <p>
+                            <strong>Technologies Used:</strong><br>
+                            C#<br>
+                            Windows Forms<br>
+                            Visual Studio 2022
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            View Details
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="mb-5">
+        <h2>Contact</h2>
+        <p>You can find me at:</p>
+        <p><strong>Gmail:</strong> leisbethramones@gmail.com</p>
+        <p><strong>Phone Number:</strong> 09171821505</p>
+
+        <p>
+        <a href="https://github.com/eririii2" target="_blank">
+            GitHub
+        </a>
+        </p>
+
+        <p>
+        <a href="https://www.linkedin.com/in/leisbeth-ann-ramones-554bb9422/" target="_blank">
+            LinkedIn
+        </a>
+        </p>
+
+        <button class="btn btn-primary">
+            Download Resume
+        </button>
+    </section>
+
 </div>

@@ -11,49 +11,133 @@
 </head>
 
 <body>
-    <div class="container-fluid">
-        <div class="row">
-            <nav class="col-md-3 col-lg-2 text-dark min-vh-100 p-3"
-                 style="background-color: #F5BD33;">
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark d-md-none">
+            <div class="container-fluid">
 
-                <h3 class="text-center">Portfolio</h3>
-                <hr>
+                <a class="navbar-brand" href="#">Portfolio</a>
 
-                <ul class="nav flex-column">
-                    <li class="nav-item">
-                        <a class="nav-link text-white" href="#home">Home</a>
-                    </li>
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mobileMenu">
 
-                    <li class="nav-item">
-                        <a class="nav-link text-white" href="#about">About Me</a>
-                    </li>
+                    <span class="navbar-toggler-icon"></span>
 
-                    <li class="nav-item">
-                        <a class="nav-link text-white" href="#skills">Skills</a>
-                    </li>
+                </button>
 
-                    <li class="nav-item">
-                        <a class="nav-link text-white" href="#projects">Projects</a>
-                    </li>
+                <div class="collapse navbar-collapse" id="mobileMenu">
 
-                    <li class="nav-item">
-                        <a class="nav-link text-white" href="#contact">Contact</a>
-                    </li>
+                    <ul class="navbar-nav">
 
-                </ul>
-            </nav>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="Index">
+                                Home
+                            </a>
+                        </li>
 
-            <main class="col-md-9 col-lg-10 p-4">
-                @RenderBody()
-            </main>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="About">
+                                About Me
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="Skills">
+                                Skills
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="Projects">
+                                Projects
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="Contact">
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+        </nav>
+
+        <div class="container-fluid">
+            <div class="row">
+
+                <nav class="col-md-3 col-lg-2 d-none d-md-block text-dark min-vh-100 p-3"
+                     style="background-color:#F5BD33;">
+
+                    <h3 class="text-center">Portfolio</h3>
+
+                    <hr>
+
+                    <ul class="nav flex-column">
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark"
+                               asp-controller="Home"
+                               asp-action="Index">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark"
+                               asp-controller="Home"
+                               asp-action="About">
+                                About Me
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark"
+                               asp-controller="Home"
+                               asp-action="Skills">
+                                Skills
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark"
+                               asp-controller="Home"
+                               asp-action="Projects">
+                                Projects
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark"
+                               asp-controller="Home"
+                               asp-action="Contact">
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+                <main class="col-12 col-md-9 col-lg-10 p-4">
+                    @RenderBody()
+                </main>
+
+            </div>
         </div>
-    </div>
-
-<div class="container">
-    <main role="main" class="pb-3">
-        @RenderBody()
-    </main>
-</div>
 
 <footer class="border-top footer text-muted">
     <div class="container">
